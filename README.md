@@ -7,7 +7,7 @@
 Community plugins for [Nari](https://narimusic.com): listening stats, a cleaner queue, and your music sources one tap away.
 
 <!-- plugin-badges:start -->
-[![Listening Wrapped 1.4.6](https://img.shields.io/badge/Listening_Wrapped-1.4.6-ed4963?style=for-the-badge)](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Listening-Wrapped)
+[![Listening Wrapped 1.4.7](https://img.shields.io/badge/Listening_Wrapped-1.4.7-ed4963?style=for-the-badge)](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Listening-Wrapped)
 [![Queue Tools 1.0.4](https://img.shields.io/badge/Queue_Tools-1.0.4-4cba7b?style=for-the-badge)](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Queue-Tools)
 [![Source Switcher 1.2.3](https://img.shields.io/badge/Source_Switcher-1.2.3-009ff3?style=for-the-badge)](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Source-Switcher)
 <!-- plugin-badges:end -->
@@ -25,7 +25,7 @@ Community plugins for [Nari](https://narimusic.com): listening stats, a cleaner 
 <!-- plugin-downloads:start -->
 | Plugin | What it does | Download |
 | :--- | :--- | :---: |
-| 🔴 **[Listening Wrapped](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Listening-Wrapped)** | Your month or year in music, with top songs, artists, albums, and listening time. | [**v1.4.6 · ZIP**](https://github.com/Pirate2122yt/Nari-Extras/raw/refs/heads/main/Plugins/Listening-Wrapped/listening-wrapped-1.4.6.zip) |
+| 🔴 **[Listening Wrapped](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Listening-Wrapped)** | Your month or year in music, with top songs, artists, albums, and listening time. | [**v1.4.7 · ZIP**](https://github.com/Pirate2122yt/Nari-Extras/raw/refs/heads/main/Plugins/Listening-Wrapped/listening-wrapped-1.4.7.zip) |
 | 🟢 **[Queue Tools](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Queue-Tools)** | Remove duplicates, shuffle upcoming songs, and choose how many songs each artist gets. | [**v1.0.4 · ZIP**](https://github.com/Pirate2122yt/Nari-Extras/raw/refs/heads/main/Plugins/Queue-Tools/queue-tools-1.0.4.zip) |
 | 🔵 **[Quick Source Switcher](https://github.com/Pirate2122yt/Nari-Extras/tree/main/Plugins/Source-Switcher)** | Choose your music sources and switch between them with a corner button. | [**v1.2.3 · ZIP**](https://github.com/Pirate2122yt/Nari-Extras/raw/refs/heads/main/Plugins/Source-Switcher/source-switcher-1.2.3.zip) |
 <!-- plugin-downloads:end -->
